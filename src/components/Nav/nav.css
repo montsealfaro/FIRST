@@ -38,7 +38,7 @@
 }
 
 .navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
-    color: rgb(243, 47, 47);
+    color: rgb(255, 255, 255);
 }
 
 .nav-link {

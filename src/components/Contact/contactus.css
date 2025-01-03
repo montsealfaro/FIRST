@@ -1,0 +1,51 @@
+.containercont{
+    height: fit-content;
+    width: fit-content;
+    background-color: #ee768ec8 ;
+    position: relative;
+    left: 20px;
+    border-radius: 10%;
+}
+
+.contenedor-info{
+    width: 750px;
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.titulo{
+    color: #ffffff !important;
+    margin-bottom: 50px;
+    font-weight: 500;
+}
+
+.sub-text{
+    color: #ffffff !important;
+    margin-bottom: 30px;
+}
+
+#name{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+#email{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#message{
+    height: 250px;
+}
+
+#send{
+    background-color: #c2275d !important;
+    color: white !important;
+    font-weight: 500;
+}
+
+.labels-contacts{
+    font-weight: 800;
+    margin-bottom: 5px;
+}

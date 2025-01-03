@@ -13,6 +13,11 @@ export default function Products(){
             <InterNav></InterNav>
             <Nav></Nav>
             <Tarjetas></Tarjetas>
+            <div className="d-flex justify-content-center">
+            <button type="button" class="btn btn-prod" data-bs-toggle="button">
+                    <h3> show me more </h3>
+                </button>
+            </div>
             <Collage/>
             <Footer></Footer>
 

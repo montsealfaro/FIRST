@@ -1,41 +1,86 @@
-import "./nav.css"
+import "./nav.css";
 import { Link } from "react-router-dom";
-import InterNav from "../../components/Separador"
-export default function Nav(){
+import { useEffect, useState } from "react";
+import { useCart } from "../../context/CartContext";
+import { useUI } from "../../context/UIContext";
+import ClubControls from "../../ClubControls";
 
-    return (
-        <div className="bar sticky-lg-top">
-        
-        <div className="barra">
-            <div className="navv">
-                <nav class="navbar navbar-expand-lg">
-                <div class="container-fluid">
-                    <a to="/" class="navbar-brand text" id="title" href="home">MySpace!</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
-                        <ul class="navbar-nav">
-                            <li class="nav-item">
-                                <a to="/"  class="nav-link active text" aria-current="page" href="home">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a to='/products'  class="nav-link text" href="products">Products</a>
-                            </li>
-                            <li class="nav-item">
-                                <a to="/contact"  class="nav-link text" href="contact">Contact</a>
-                            </li>
-                            
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-            </div>
-            
+export default function Nav() {
+  const { totalItems, setOpen } = useCart();
+  const [bump, setBump] = useState(120);
+  const { clubMode, setClubMode } = useUI();
+  
 
+
+  useEffect(() => {
+    if (totalItems === 0) return;
+    setBump(true);
+    const t = setTimeout(() => setBump(false), 300);
+    return () => clearTimeout(t);
+  }, [totalItems]);
+
+  const [dark, setDark] = useState(false);
+  const toggleTheme = () => {
+    document.body.classList.toggle("dark");
+    setDark((prev) => !prev);
+  };
+
+  const [bpm, setBpm] = useState(120);
+
+  return (
+    <div className="bar">
+      <div className="barra">
+        <div className="navv">
+          <nav className="navbar">
+            <ul className="navbar-nav">
+              <li className="nav-item">
+                <Link to="/" className="nav-link text" id="title">
+                  MySpace!
+                </Link>
+              </li>
+
+              <li className="nav-item">
+                <Link to="/" className="nav-link text">
+                  Home
+                </Link>
+              </li>
+
+              <li className="nav-item">
+                <Link to="/products" className="nav-link text">
+                  Products
+                </Link>
+              </li>
+
+              <li className="nav-item">
+                <Link to="/contact" className="nav-link text">
+                  Contact
+                </Link>
+              </li>
+            </ul>
+          </nav>
         </div>
-        </div>
-        
+      </div>
 
-    )
+      {/* Botón carrito */}
+      <div className="sidbox">
+        <button
+        className={`cart-btn ${bump ? "bump" : ""}`}
+        onClick={() => setOpen(true)}
+      >
+        🛒 {totalItems}
+      </button>
+      </div>
+
+      <button onClick={toggleTheme}>
+        {dark ? "☀︎" : "☾"}
+      </button>
+      <button onClick={() => setClubMode(!clubMode)}>
+        🎚 CLUB
+      </button>
+
+      <ClubControls bpm={bpm} setBpm={setBpm} mode={clubMode} />
+
+
+    </div>
+  );
 }

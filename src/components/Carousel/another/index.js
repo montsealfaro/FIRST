@@ -1,18 +1,21 @@
 import React, { useEffect, useRef, useState } from 'react'
 import imagenes from '../../../assets/imagenes'
+import animaciones from '../../Animaciones/animaciones'
 import Matcha from '../../Animaciones/matcha'
+import './another.css'
 
 
 export const Another = () => {
 
   return(
     <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
-  <div class="carousel-inner">
-    <div class="carousel-item active text">
-      <img src={imagenes.portada4} class="d-block w-100" alt="..."/>
+  <div class="carousel-inner w-auto">
+    <div class="carousel-item c-sprite active text">
+      <div class="sprite"></div>
+      <div class="sprite2"></div>
     </div>
-    <div class="carousel-item">
-      <img src={imagenes.portada5} class="d-block w-100" alt="..."/>
+    <div class="carousel-item c-sprite2">
+      <div class="sprite3"></div>
     </div>
     <div class="carousel-item">
       <Matcha/>

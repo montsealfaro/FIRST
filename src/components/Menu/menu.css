@@ -1,0 +1,39 @@
+.menu {
+  width: fit-content;
+}
+
+.bi-back{
+  font-size: 2em;
+}
+
+.submenu{
+    width: 100px;
+}
+
+.menu button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  margin-bottom: 2px;
+  border-radius: 4px;
+}
+
+.menu button:hover {
+  background: #0056b3;
+}
+
+.submenu, .subsubmenu {
+  margin-left: 10px; /* Indentación */
+}
+
+.submenu button {
+  background: #0056b3;
+}
+
+.subsubmenu button {
+  background: #003f7f;
+}

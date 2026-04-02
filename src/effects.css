@@ -1,0 +1,47 @@
+body.club::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(circle at 50% 50%,
+      rgba(255,0,80,0.08),
+      transparent 60%),
+    radial-gradient(circle at 52% 50%,
+      rgba(0,200,255,0.08),
+      transparent 60%);
+
+  mix-blend-mode: screen;
+  animation: chromaMove 6s ease-in-out infinite;
+}
+
+body.club::after {
+  opacity: 0.25; /* antes 0.08 */
+}
+
+.club-controls {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-family: monospace;
+  color: var(--c2);
+  mix-blend-mode: screen;
+  text-shadow:
+    -1px 0 var(--c1),
+     1px 0 var(--c3);
+}
+
+.club-controls input[type="range"] {
+  width: 160px;
+  appearance: none;
+  background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3));
+  height: 4px;
+  border-radius: 2px;
+}
+
+@keyframes chromaMove {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(-1px, 1px); }
+  100% { transform: translate(0, 0); }
+}

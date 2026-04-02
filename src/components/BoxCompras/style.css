@@ -1,0 +1,21 @@
+.carrito {
+  position: absolute;
+  right: -300px; /* oculto inicialmente */
+  top: 50px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  color: #000;
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Cuando está activo, aparece */
+.carrito.activo {
+  right: 10px; /* se desliza hacia dentro */
+  opacity: 1;
+}

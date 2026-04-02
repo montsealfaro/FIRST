@@ -3,5 +3,9 @@ h1, h2, h3, h4, h5, h6, p, li, ul, label, input, button, .btn{
 }
 
 body{
-    background-color: rgba(255, 252, 241, 0.428);
+    background-image: url("https://i.pinimg.com/originals/5b/60/2b/5b602bb4862ef616a842982204b27c5b.gif");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: fit-content;
 }

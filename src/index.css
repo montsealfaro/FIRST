@@ -11,3 +11,97 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --muted: #666;
+}
+
+.dark {
+  --bg: #0e0e0e;
+  --text: #f2f2f2;
+  --muted: #888;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body.club {
+  background: #0a0a0a;
+  color: #eaeaea;
+}
+
+body.club .cart {
+  background: rgba(10,10,10,0.9);
+  border-left: 1px solid rgba(255,255,255,0.05);
+}
+
+body.club::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255,255,255,0.03),
+    rgba(255,255,255,0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  animation: glitchMove 0.15s infinite;
+  
+}
+
+@keyframes glitchMove {
+  from { transform: translateY(0); }
+  to   { transform: translateY(2px); }
+}
+
+:root {
+  --c1: #ff2a6d;
+  --c2: #05d9e8;
+  --c3: #d1f7ff;
+
+  --transition-speed: 1.2s;
+}
+
+body {
+  transition:
+    background var(--transition-speed) ease,
+    color var(--transition-speed) ease;
+}
+
+/* NIGHT */
+body.night {
+  background: #050505;
+  color: #dcdcdc;
+}
+
+/* DAY */
+body.day {
+  background: #f4f4f4;
+  color: #111;
+}
+
+/* CLUB MODE */
+body.club {
+  background: linear-gradient(
+    120deg,
+    var(--c1),
+    var(--c2),
+    var(--c3)
+  );
+  background-size: 400% 400%;
+  animation: clubGradient 12s ease infinite;
+}
+
+@keyframes clubGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+

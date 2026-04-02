@@ -1,11 +1,13 @@
-import portada from "./imgs/foto.jpg"
-import portada2 from "./imgs/foto2.jpg"
-import portada3 from "./imgs/foto3.jpg"
-import portada4 from "./imgs/foto5.PNG"
-import portada5 from "./imgs/foto6.PNG"
-import portada6 from "./imgs/foto7.PNG"
-import log0 from "./imgs/logo.PNG"
-import logo from "./imgs/foto4.jpg"
+import portada01 from "./imgs/foto.jpg"
+import portada02 from "./imgs/foto2.jpg"
+import portada03 from "./imgs/foto3.jpg"
+import portada04 from "./imgs/foto5.jpg"
+import portada05 from "./imgs/foto6.jpg"
+import portada06 from "./imgs/foto7.jpg"
+import portada07 from "./png/portada.png"
+import logo from "./imgs/logo.PNG"
+
+import slogan from "./imgs/foto4.jpg"
 import cafe01 from "./png/cafe01.png"
 import cafe02 from "./png/cafe02.png"
 import cafe03 from "./png/cafe03.png"
@@ -25,7 +27,6 @@ import local from "./png/local.png"
 import medialuna from "./png/medialuna.png"
 import menu from "./png/menu.png"
 import mix from "./png/mix.png"
-import portada04 from "./png/portada.png"
 import takeaway from "./png/takeaway.png"
 import tetera from "./png/tetera.png"
 import tostada from "./png/tostada.png"
@@ -34,10 +35,17 @@ import wafflee from "./png/wafflee.png"
 
 
 export default {
-    "portada" : portada,
-    "portada2" : portada2,
-    "portada3" : portada3,
+
+    "portada01" : portada01,
+    "portada02" : portada02,
+    "portada03" : portada03,
+    "portada04" : portada04,
+    "portada05" : portada05,
+    "portada06" : portada06,
+    "portada07" : portada07,
     "logo" : logo,
+    'slogan': slogan,
+
     "cafe01":cafe01,
     "cafe02":cafe02,
     "cafe03":cafe03,
@@ -57,11 +65,9 @@ export default {
     "medialuna":medialuna,
     "menu":menu,
     "mix":mix,
-    "portada":portada,
     "takeaway":takeaway,
     "tetera":tetera,
     "tostada":tostada,
     "wafflee":wafflee,
-    "portada04":portada04,
     
 };

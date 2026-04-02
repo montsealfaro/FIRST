@@ -15,13 +15,13 @@ export const Carousel = () => {
           </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <img src={imagenes.cup} class="d-block w-100" alt="..." id="carimg"/>
+              <img src={imagenes.cup} class="justify-content-center w-100" alt="..." id="carimg"/>
             </div>
             <div class="carousel-item">
-              <img src={imagenes.medialuna} class="d-block w-100 h-100" alt="..." id="carimg"/>
+              <img src={imagenes.medialuna} class="justify-content-center w-100" alt="..." id="carimg"/>
             </div>
             <div class="carousel-item" >
-            <img src={imagenes.choco} class="d-block w-100 h-100" alt="..." id="carimg"/>
+            <img src={imagenes.cafe02} class="justify-content-center w-75" alt="..." id="carimg"/>
             </div>
           </div>
           <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">

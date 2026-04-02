@@ -1,0 +1,35 @@
+.card{
+    position: relative;
+    width: 200px;
+
+    background: rgba(255, 255, 255, 0); /* Blanco muy transparente */
+    backdrop-filter: blur(10px); /* Desenfoque del fondo */
+    -webkit-backdrop-filter: blur(10px); /* Soporte para Safari */
+  
+    border-radius: 100px; /* Bordes redondeados */
+    border: 0.5px solid rgba(255, 255, 255, 0.43); /* Borde translúcido */
+    color: white; /* Texto visible sobre fondos oscuros */
+    
+}
+
+.butt{
+    width: fit-content;
+    align-self: center;
+    background: rgba(255, 255, 255, 0.1); /* Blanco muy transparente */
+    backdrop-filter: blur(10px); /* Desenfoque del fondo */
+    -webkit-backdrop-filter: blur(10px); /* Soporte para Safari */
+    border-radius: 10px; /* Bordes redondeados */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Borde translúcido */
+    color: white; /* Texto visible sobre fondos oscuros */
+}
+
+.imgcard{
+    border-radius: 6rem;
+    
+}
+
+#Slides{
+    width: 200px;
+    height: 200px;
+    
+}

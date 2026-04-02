@@ -6,8 +6,8 @@ export default function Information(){
             
             <div className="boxes d-flex justify-content-center">
 
-                <div id="boximg" className="img-thumbnail">
-                        <img src="https://i.pinimg.com/564x/19/7b/73/197b736d724ac3f1b4cdcddd0740d1e1.jpg" className="slide img-fluid"/>
+                <div id="boximg" className="h-75">
+                        <img src="https://i.pinimg.com/564x/19/7b/73/197b736d724ac3f1b4cdcddd0740d1e1.jpg" className="rounded-5 slide"/>
                     </div>                
 
                 <div className="p-5" id="learnmore">

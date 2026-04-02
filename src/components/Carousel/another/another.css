@@ -31,3 +31,45 @@
     transition: transform .6s ease-in-out;
 }
 
+ .sprite {
+    width: 700px; /* tamaño final visible */
+    height: 495px;
+    background: url("file:///Users/montse/Downloads/Ilustración_sin_título.png") no-repeat;
+    background-size: 100% 100%; /* 8 frames horizontales */
+    animation: play 10s steps(8) 1 forwards;
+  }
+
+
+  .sprite2 {
+    width: 800px; /* tamaño final visible */
+    height: 595px;
+    background: url("file:///Users/montse/Downloads/Ilustración_sin_título%204.png") no-repeat;
+    background-size: 100% 100%; /* 8 frames horizontales */
+    animation: play 4s steps(8) 1 forwards; 
+    margin-top: -510px;
+    margin-left: -69px;
+  }
+
+.c-sprite{
+  margin-left: -8%;
+  margin-top: -5%;
+}
+
+ .sprite3{
+    width: 1200px; /* tamaño final visible */
+    height: 700px;
+    background: url("file:///Users/montse/Downloads/Ilustración_sin_título-2.png") no-repeat;
+    background-size: 100% 100%; /* 8 frames horizontales */
+    animation: play 10s steps(8) 1 forwards;
+  }
+
+.c-sprite2{
+    margin-left: -48%;
+    margin-top: -35%;
+  }
+
+  @keyframes play {
+    to {
+      background-position: -100% 0;
+    }
+  }

@@ -1,7 +1,7 @@
 import "./header.css";
 import imagenes from '../../assets/imagenes'
-import Matcha from "../Animaciones/matcha";
 import { Another } from "../Carousel/another";
+import Carrito from "../BoxCompras";
 export default function Header(){
 
     return (
@@ -16,7 +16,7 @@ export default function Header(){
                     <button id="button-h"> SHOP ALL PRODUCTS </button>
                 </div>
                 
-                <div className="cont-head d-flex justify-content-center container-fluid">
+                <div className="cont-head justify-content-center container-fluid w-50">
                     <Another></Another>
                 </div>
 

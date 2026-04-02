@@ -1,6 +1,5 @@
 .inter{
     height: 50px;
-    background-color: blanchedalmond;
     position: relative;
 }
 
@@ -10,7 +9,7 @@
     text-align: center;
     width: fit-content;
     white-space: nowrap;
-    animation: move-rtl 5900ms linear infinite;
+    animation: move-rtl 5ms linear infinite;
 }
 @keyframes move-rtl{
     0% {
